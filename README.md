@@ -37,7 +37,12 @@ This project implements an **end-to-end machine learning system** designed to su
 ---
 
 ## Data Sources
-The primary data is retrieved seamlessly from an internal SQLite Database `inventory.db` working in harmony alongside the `data/` data store directory housing CSV snapshots. The tables contain features evaluating invoices, purchase quantities, equivalent item dollars, and historical freight information.
+The project uses a SQLite database (`inventory.db`, ~414 MB). Two tables are used for modelling:
+- `vendor_invoice` – invoice-level data: quantity, invoice dollars, freight cost, PO date, invoice date and pay date
+- `purchases` – line-item purchase data: brand, quantity, dollars, PO date and receiving date
+
+Because the file exceeds GitHub's size limit, it is hosted here: [Download inventory.db](https://drive.google.com/file/d/1E77Qq7-sucfYdSNwcA1ywtUROP9DJaFQ/view?usp=sharing)
+After downloading, place it in the main project folder (next to `app.py`) before running the training scripts.
 
 ---
 
