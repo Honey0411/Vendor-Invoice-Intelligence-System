@@ -1,6 +1,8 @@
 # Vendor Invoice Intelligence System
 **Freight Cost Prediction & Invoice Risk Flagging**
 
+A machine learning project that helps a finance team (1) estimate the expected freight cost of a vendor invoice and (2) flag invoices that should be reviewed manually. Both models are served through a simple Streamlit web app.
+
 ## Demo
 Here is a quick look at the Vendor Invoice Intelligence Portal:
 
